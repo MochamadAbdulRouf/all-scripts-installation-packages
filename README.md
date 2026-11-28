@@ -13,6 +13,12 @@ maupun setelah clone repo ini.
 | `scripts/install-hermes.sh` | Memasang **Hermes Agent** (Nous Research) — AI agent framework. |
 | `scripts/install-hotclip.sh` | Memasang **HotClip** — tool AI lokal untuk memotong video panjang / rekaman live jadi klip vertikal 9:16. |
 
+## Dokumentasi
+
+- [`docs/hotclip-ai-lokal-vs-provider.md`](docs/hotclip-ai-lokal-vs-provider.md) — cara
+  memakai HotClip dengan **AI lokal (Ollama)** atau **provider cloud** (OpenAI/DeepSeek/
+  OpenRouter/Gemini), lengkap dengan rekomendasi model untuk tiap skenario.
+
 ---
 
 ## Cara pakai (umum)
