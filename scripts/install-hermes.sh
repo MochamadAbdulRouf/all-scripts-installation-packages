@@ -107,6 +107,3 @@ EOF
 }
 
 main "$@"
-
-# aktivation path for hermes
-export PATH="$HOME/.local/bin:$PATH"
