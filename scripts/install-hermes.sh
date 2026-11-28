@@ -78,6 +78,16 @@ run_official_installer() {
   curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
 }
 
+# --- 4. Setup PATH -----------------------------------------------------------
+setup_path() {
+  if ! grep -q '\.local/bin' "$HOME/.bashrc" 2>/dev/null; then
+    printf '\n# Activation path for Hermes\nexport PATH="$HOME/.local/bin:$PATH"\n' >> "$HOME/.bashrc"
+    ok "PATH added to ~/.bashrc"
+  else
+    log "PATH already configured in ~/.bashrc"
+  fi
+}
+
 # --- main --------------------------------------------------------------------
 main() {
   install_prereqs
@@ -97,3 +107,6 @@ EOF
 }
 
 main "$@"
+
+# aktivation path for hermes
+export PATH="$HOME/.local/bin:$PATH"
